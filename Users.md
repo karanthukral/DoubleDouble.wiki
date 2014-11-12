@@ -1,7 +1,7 @@
-#User
+###User
 - Able to input personal caffeine consumption and view personal data
 
-#Data
+###Data
 | column          | type         |
 |-----------------|--------------|
 | id              | PK (int)     |
