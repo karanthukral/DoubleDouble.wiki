@@ -1,16 +1,16 @@
 Welcome to the DoubleDouble wiki!
 This is a quick and simple overview of the project.
 
-#Why?
+##Why?
 - To provide users an easy way to track their caffeine consumption and see the resulting data in a visual form.
 - To collect generalized anonymous data to study overarching caffeine consumption of the population
 
-#How?
+##How?
 - Develop a Node.js backend to process and store data.
 - Simple web app to sign in, add caffeine consumption and see the visual data for the user
 - Use Chart.js or similar libraries to visualize the data
 
-#Improvements?
+##Improvements?
 - Make a web app for mobile devices
 - Make native iOS App?
 - Native Android App?
