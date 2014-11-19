@@ -6,7 +6,7 @@ This is a quick and simple overview of the project.
 - To collect generalized anonymous data to study overarching caffeine consumption of the population
 
 ##How?
-- Develop a Node.js backend to process and store data.
+- Develop a Sinatra backend to process and store data.
 - Simple web app to sign in, add caffeine consumption and see the visual data for the user
 - Use Chart.js or similar libraries to visualize the data
 
