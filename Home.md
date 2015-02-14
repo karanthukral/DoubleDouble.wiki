@@ -14,8 +14,3 @@ This is a quick and simple overview of the project.
 - Make a web app for mobile devices
 - Make native iOS App?
 - Native Android App?
-
-##Design Ideas
-- Home Page
-  - Will have sign in form and show the data for all users (ananonamiaed).
-![Home Page](http://www.dropbox.com/s/p5q9rc8bpkgwm8h/Screenshot%202015-02-14%2012.30.45.png?dl=0)
