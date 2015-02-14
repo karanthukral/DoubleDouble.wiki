@@ -18,4 +18,4 @@ This is a quick and simple overview of the project.
 ##Design Ideas
 - Home Page
   - Will have sign in form and show the data for all users (ananonamiaed).
-![](https://www.dropbox.com/s/p5q9rc8bpkgwm8h/Screenshot%202015-02-14%2012.30.45.png?dl=0)
+![Home Page](https://www.dropbox.com/s/p5q9rc8bpkgwm8h/Screenshot%202015-02-14%2012.30.45.png?dl=0)
